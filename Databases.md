@@ -6,3 +6,8 @@
 * names - `staging-puzzle-games`, `test-puzzle-games`, `puzzle-games`
 * host - `ds155218.mlab.com`
 * port - `55218`
+## Managing data
+See [`run.cmd`](https://github.com/Karmello/puzzle-games-api/blob/master/run.cmd) Windows batch file.
+* `run db import [staging|test|prod]` - will load one of remote dbs data in local db
+* `run db export [staging|test|prod]` - will load local db data in one of remote dbs
+* `run db reset [staging|test|prod|local]` - will reset one of remote dbs to its initial clean state
