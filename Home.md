@@ -1,2 +1,2 @@
 Welcome to the puzzle-games-api wiki!
-See also [APP wiki page](https://github.com/Karmello/puzzle-games/wiki).
+See also [app wiki page](https://github.com/Karmello/puzzle-games/wiki).
