@@ -10,4 +10,4 @@
 Use `run db <action> <db> <username> <password>` command. You should usually be able to skip credentials with local db. See [`run.cmd`](https://github.com/Karmello/puzzle-games-api/blob/master/run.cmd) Windows batch file for more details.
 * `run db import [staging|test|prod]` - will load one of the remote db's data into local db
 * `run db export [staging|test|prod]` - will load local db data into one of the remote dbs
-* `run db reset [staging|test|prod|local]` - will reset one of dbs to its initial clean state 
+* `run db reset [staging|test|prod|local]` - will reset one of the dbs to its initial clean state 
