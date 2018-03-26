@@ -1,0 +1,1 @@
+See also [App wiki page](https://github.com/Karmello/puzzle-games/wiki).
