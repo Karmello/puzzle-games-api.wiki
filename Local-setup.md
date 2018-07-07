@@ -8,4 +8,4 @@
 
 * `nodemon server.js` & navigate to `localhost:3001`
 
-* `npm test` to run tests
+* `npm run test` to run tests
