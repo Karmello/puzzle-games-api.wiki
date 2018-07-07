@@ -3,6 +3,7 @@
 * host - `localhost`
 * port - `27017`
 ## Remote
+https://mlab.com
 * names - `staging-puzzle-games`, `puzzle-games`
 * host - `ds155218.mlab.com`
 * port - `55218`
